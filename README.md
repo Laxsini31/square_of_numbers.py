@@ -1,0 +1,1 @@
+# square_of_numbers.py
